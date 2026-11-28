@@ -1,6 +1,3 @@
-- ### 🚀 Projetos em destaque   
-- 
-
 <h1 align="center">Olá, eu sou o madkils 👋</h1>
 <p align="center">
   <b>Analista & Desenvolvedor</b> · Ports de jogos de console para PC 🎮
