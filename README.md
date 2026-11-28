@@ -1,3 +1,4 @@
+<p align="center"><img src="banner-github.svg" width="100%" /></p>
 <h1 align="center">Olá, eu sou o madkils 👋</h1>
 <p align="center">
   <b>Analista & Desenvolvedor</b> · Ports de jogos de console para PC 🎮
