@@ -1,7 +1,4 @@
-"Projetos em destaque" ficou grudado na lista. Hoje está assim:
-- 📫 Fale comigo: **[seu Discord / e-mail / LinkedIn]**
-- ### 🚀 Projetos em destaque
-   
+- ### 🚀 Projetos em destaque   
 - 
 
 <h1 align="center">Olá, eu sou o madkils 👋</h1>
