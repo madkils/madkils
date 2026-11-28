@@ -9,7 +9,8 @@
 - 🎮 Trabalho com **ports não oficiais de jogos de console (Xbox 360 / PS3 / PS4) para PC**
 - 🔍 Engenharia reversa, análise de binários e adaptação de engines
 - 🇧🇷 Faço **traduções PT-BR** para PC, Xenia e Xbox 360 RGH
-- ### 🚀 Projetos em destaque
+
+### 🚀 Projetos em destaque
 <p align="center">
   <a href="https://github.com/madkils/Naruto-Rise-of-a-Ninja-PC-Port">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=madkils&repo=Naruto-Rise-of-a-Ninja-PC-Port&theme=tokyonight&hide_border=true" />
