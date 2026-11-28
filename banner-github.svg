@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#151a33"/>
+      <stop offset="1" stop-color="#1f1440"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#f7768e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a2a4a"/>
+      <stop offset="1" stop-color="#0e1626"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7aa2f7" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="scr"><rect x="958" y="92" width="176" height="108" rx="4"/></clipPath>
+    <style>
+      .mono { font-family: 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .flow { stroke-dasharray: 6 10; animation: flow 1.2s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -32; } }
+      .byte { animation: travel 3s linear infinite; opacity: 0; }
+      .b2 { animation-delay: 1s; } .b3 { animation-delay: 2s; }
+      @keyframes travel {
+        0% { transform: translateX(0); opacity: 0; }
+        15% { opacity: 1; } 85% { opacity: 1; }
+        100% { transform: translateX(130px); opacity: 0; }
+      }
+      .tw { animation: tw 3s ease-in-out infinite; }
+      .t2 { animation-delay: .8s; } .t3 { animation-delay: 1.6s; } .t4 { animation-delay: 2.3s; }
+      @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+      .scan { animation: scan 2.4s linear infinite; }
+      @keyframes scan { from { transform: translateY(0); } to { transform: translateY(108px); } }
+      .pulse { animation: pulse 2s ease-in-out infinite; transform-origin: 720px 160px; }
+      @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .byte { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- fundo -->
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+
+  <!-- pixels piscando -->
+  <g fill="#7aa2f7">
+    <rect class="tw" x="70" y="40" width="4" height="4"/>
+    <rect class="tw t2" x="520" y="30" width="4" height="4"/>
+    <rect class="tw t3" x="610" y="280" width="4" height="4"/>
+    <rect class="tw t4" x="1150" y="48" width="4" height="4"/>
+    <rect class="tw t2" x="420" y="270" width="3" height="3" fill="#bb9af7"/>
+    <rect class="tw t3" x="1100" y="270" width="3" height="3" fill="#f7768e"/>
+    <rect class="tw" x="850" y="40" width="3" height="3" fill="#9ece6a"/>
+  </g>
+
+  <!-- texto -->
+  <text x="64" y="74" class="mono" font-size="16" fill="#565f89">// hello, world</text>
+  <text x="62" y="150" class="sans" font-size="76" font-weight="800" fill="url(#title)" letter-spacing="-1">madkils</text>
+  <rect class="cursor" x="362" y="98" width="14" height="56" fill="#bb9af7"/>
+  <text x="66" y="194" class="sans" font-size="26" font-weight="600" fill="#c0caf5">Analista &amp; Desenvolvedor</text>
+  <text x="66" y="236" class="mono" font-size="17" fill="#9aa5ce">
+    <tspan fill="#9ece6a">$</tspan> port --from console --to pc --lang pt-br
+  </text>
+  <g class="mono" font-size="14">
+    <rect x="66" y="256" width="168" height="28" rx="14" fill="#7aa2f7" fill-opacity="0.14" stroke="#7aa2f7" stroke-opacity="0.5"/>
+    <text x="150" y="275" text-anchor="middle" fill="#7aa2f7">engenharia reversa</text>
+    <rect x="244" y="256" width="132" height="28" rx="14" fill="#bb9af7" fill-opacity="0.14" stroke="#bb9af7" stroke-opacity="0.5"/>
+    <text x="310" y="275" text-anchor="middle" fill="#bb9af7">ports nativos</text>
+    <rect x="386" y="256" width="132" height="28" rx="14" fill="#9ece6a" fill-opacity="0.14" stroke="#9ece6a" stroke-opacity="0.5"/>
+    <text x="452" y="275" text-anchor="middle" fill="#9ece6a">traduções BR</text>
+  </g>
+
+  <!-- controle (genérico) -->
+  <g transform="translate(600 112)">
+    <path d="M30 0 H130 C160 0 172 20 178 48 L186 88 C190 108 172 120 158 108 L132 84 H28 L2 108 C-12 120 -30 108 -26 88 L-18 48 C-12 20 0 0 30 0 Z"
+          fill="#1e2440" stroke="#7aa2f7" stroke-width="2.5" filter="url(#glow)"/>
+    <!-- direcional -->
+    <path d="M28 30 h10 v12 h12 v10 h-12 v12 h-10 v-12 h-12 v-10 h12 z" fill="#7aa2f7"/>
+    <!-- botoes -->
+    <circle cx="132" cy="30" r="7" fill="#f7768e"/>
+    <circle cx="148" cy="46" r="7" fill="#9ece6a"/>
+    <circle cx="116" cy="46" r="7" fill="#e0af68"/>
+    <circle cx="132" cy="62" r="7" fill="#7dcfff"/>
+    <!-- analogicos -->
+    <circle cx="58" cy="78" r="11" fill="#0d1117" stroke="#565f89" stroke-width="2"/>
+    <circle cx="102" cy="78" r="11" fill="#0d1117" stroke="#565f89" stroke-width="2"/>
+  </g>
+
+  <!-- fluxo de bytes -->
+  <path class="flow" d="M796 160 H950" stroke="#bb9af7" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M940 150 L954 160 L940 170" stroke="#bb9af7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="mono" font-size="13" fill="#7dcfff">
+    <text class="byte" x="806" y="146">0x4D</text>
+    <text class="byte b2" x="806" y="146">0xC3</text>
+    <text class="byte b3" x="806" y="146">0x90</text>
+  </g>
+
+  <!-- monitor -->
+  <g>
+    <rect x="948" y="82" width="196" height="128" rx="10" fill="#1e2440" stroke="#7aa2f7" stroke-width="2.5" filter="url(#glow)"/>
+    <rect x="958" y="92" width="176" height="108" rx="4" fill="url(#screen)"/>
+    <g clip-path="url(#scr)">
+      <!-- campo/jogo -->
+      <rect x="958" y="150" width="176" height="50" fill="#2d6a4f" fill-opacity="0.55"/>
+      <path d="M1046 150 V200 M958 175 H1134" stroke="#c0caf5" stroke-opacity="0.35"/>
+      <circle cx="1046" cy="175" r="10" fill="none" stroke="#c0caf5" stroke-opacity="0.35"/>
+      <text x="968" y="114" class="mono" font-size="12" fill="#9ece6a">60 FPS</text>
+      <text x="1124" y="114" class="mono" font-size="12" fill="#e0af68" text-anchor="end">PC</text>
+      <text x="968" y="134" class="mono" font-size="11" fill="#565f89">&gt; boot ok_</text>
+      <rect class="scan" x="958" y="92" width="176" height="3" fill="#7dcfff" fill-opacity="0.25"/>
+    </g>
+    <path d="M1030 210 L1022 232 H1070 L1062 210" fill="#1e2440" stroke="#7aa2f7" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="1008" y="232" width="76" height="6" rx="3" fill="#7aa2f7"/>
+  </g>
+</svg>
