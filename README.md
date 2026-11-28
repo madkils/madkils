@@ -1,4 +1,9 @@
-# -github.com-madkils-madkils-
+"Projetos em destaque" ficou grudado na lista. Hoje está assim:
+- 📫 Fale comigo: **[seu Discord / e-mail / LinkedIn]**
+- ### 🚀 Projetos em destaque
+   
+- 
+
 <h1 align="center">Olá, eu sou o madkils 👋</h1>
 <p align="center">
   <b>Analista & Desenvolvedor</b> · Ports de jogos de console para PC 🎮
@@ -32,7 +37,7 @@
 | 🍥 [Naruto: Rise of a Ninja](https://github.com/madkils/Naruto-Rise-of-a-Ninja-PC-Port) | Port para PC + patches de tradução PT-BR (PC, Xenia, Xbox 360 RGH) |
 | 🐉 [Dragon Ball: Burst Limit](https://github.com/madkils/BurstLimit-PC-Port-Public-Beta-1) | Port para PC, beta pública |
 | ⚽ [FIFA World Cup 2010](https://github.com/madkils/FIFA-World-Cup-2010-PC-Port) | Port para PC |
-| ⚽ [FIFA 14 (PS4)](https://github.com/madkils/FIFA-14-PS4-PC-Beta-1) | Port da versão PS4 para PC, Beta 1 |
+| ⚽ [FIFA 14 (PS4)](https://github.com/madkils/FIFA-14-PS4-PC-Beta-1) | Port da versão PS4 para PC, com online e Ultimate Team (Beta 3) |
 
 ### 🛠️ Ferramentas & Tecnologias
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
