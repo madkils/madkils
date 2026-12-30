@@ -10,6 +10,9 @@
 
 ### 🚀 Projetos em destaque
 <p align="center">
+  <a href="https://github.com/madkils/inFAMOUS-1-PC-Port">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=madkils&repo=inFAMOUS-1-PC-Port&theme=tokyonight&hide_border=true" />
+  </a>
   <a href="https://github.com/madkils/Naruto-Rise-of-a-Ninja-PC-Port">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=madkils&repo=Naruto-Rise-of-a-Ninja-PC-Port&theme=tokyonight&hide_border=true" />
   </a>
@@ -26,6 +29,7 @@
 
 | Projeto | Descrição |
 |---|---|
+| ⚡ [inFAMOUS 1 (PS3)](https://github.com/madkils/inFAMOUS-1-PC-Port) | Port nativo para PC, sem emulador. **[Beta 2](https://github.com/madkils/inFAMOUS-1-PC-Port/releases/tag/beta-2)**: 128 a 150 fps na rua em uma RTX 3050, menu em português e atualização automática. Base: [Sami Enazi](https://github.com/SamiEnazi/infamous-port) |
 | 🍥 [Naruto: Rise of a Ninja](https://github.com/madkils/Naruto-Rise-of-a-Ninja-PC-Port) | Port para PC + patches de tradução PT-BR (PC, Xenia, Xbox 360 RGH) |
 | 🐉 [Dragon Ball: Burst Limit](https://github.com/madkils/BurstLimit-PC-Port-Public-Beta-1) | Port para PC, beta pública |
 | ⚽ [FIFA World Cup 2010](https://github.com/madkils/FIFA-World-Cup-2010-PC-Port) | Port para PC |
